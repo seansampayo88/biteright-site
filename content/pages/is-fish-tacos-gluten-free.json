@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "topic_key": "fish-tacos",
+  "slug": "is-fish-tacos-gluten-free",
+  "title": "Is Fish-tacos Gluten Free? | BiteRight",
+  "description": "Public gluten safety analysis for Fish-tacos. See major risks, safer alternatives, and what to ask before ordering.",
+  "heading": "Is Fish-tacos gluten free?",
+  "intro": "This public analysis report explains the biggest gluten risks in Fish-tacos and how to order more safely.",
+  "verdict": {
+    "status": "caution",
+    "summary": "Fish tacos can pose a gluten risk primarily due to the use of flour tortillas and potential cross-contamination during preparation. Care should be taken to ensure all ingredients and cooking methods are gluten-free."
+  },
+  "disclaimer": "This guidance is informational only. Always verify ingredients and preparation with the restaurant.",
+  "meta": {
+    "updated_at": "2026-12-11"
+  },
+  "sections": [
+    {
+      "title": "Quick answer",
+      "body": "Fish-tacos can vary by recipe, ingredients, and cross-contact controls in the kitchen."
+    },
+    {
+      "title": "Common gluten risks",
+      "body": "Watch for hidden sources like soy sauce, malt flavoring, marinades, thickeners, and shared fryers."
+    },
+    {
+      "title": "How BiteRight helps",
+      "body": "Scan menus and ingredient labels with BiteRight to get a localized gluten-risk breakdown in seconds."
+    }
+  ],
+  "ingredients": {
+    "risk": [
+      "Flour tortillas",
+      "Breaded fish",
+      "Shared fryer"
+    ],
+    "safe": [
+      "Corn tortillas",
+      "Grilled fish",
+      "Dedicated GF prep area"
+    ]
+  },
+  "waiter_script": {
+    "preview": "Are the tortillas made from corn and is there a dedicated area for gluten-free preparation?"
+  },
+  "safe_alternatives": [
+    "Grilled chicken tacos",
+    "Shrimp tacos with corn tortillas",
+    "Salad with grilled fish",
+    "Rice bowls with fish",
+    "Ceviche"
+  ],
+  "faq": [
+    {
+      "question": "Can BiteRight confirm if Fish-tacos is gluten free?",
+      "answer": "BiteRight highlights likely gluten risks based on ingredients and preparation. Always confirm with the kitchen if you have coeliac disease."
+    },
+    {
+      "question": "What should I ask a restaurant?",
+      "answer": "Ask about shared equipment, sauces, marinades, and whether the kitchen has a dedicated gluten-free prep area."
+    }
+  ],
+  "cta": {
+    "title": "Want to scan menus in seconds?",
+    "body": "Download BiteRight to check ingredients and menu items on the go.",
+    "href": "https://apps.apple.com/app/biteright-gluten-scanner/id6755896176",
+    "label": "Download on the App Store"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "topic_key": "beef-stroganoff",
+  "slug": "is-beef-stroganoff-gluten-free",
+  "title": "Is Beef-stroganoff Gluten Free? | BiteRight",
+  "description": "Public gluten safety analysis for Beef-stroganoff. See major risks, safer alternatives, and what to ask before ordering.",
+  "heading": "Is Beef-stroganoff gluten free?",
+  "intro": "This public analysis report explains the biggest gluten risks in Beef-stroganoff and how to order more safely.",
+  "verdict": {
+    "status": "caution",
+    "summary": "Beef stroganoff can pose gluten risks primarily due to the use of flour in the sauce and potential cross-contamination. Care should be taken to ensure all ingredients are gluten-free."
+  },
+  "disclaimer": "This guidance is informational only. Always verify ingredients and preparation with the restaurant.",
+  "meta": {
+    "updated_at": "2026-12-11"
+  },
+  "sections": [
+    {
+      "title": "Quick answer",
+      "body": "Beef-stroganoff can vary by recipe, ingredients, and cross-contact controls in the kitchen."
+    },
+    {
+      "title": "Common gluten risks",
+      "body": "Watch for hidden sources like soy sauce, malt flavoring, marinades, thickeners, and shared fryers."
+    },
+    {
+      "title": "How BiteRight helps",
+      "body": "Scan menus and ingredient labels with BiteRight to get a localized gluten-risk breakdown in seconds."
+    }
+  ],
+  "ingredients": {
+    "risk": [
+      "Wheat flour (used for thickening)",
+      "Soy sauce (if not labeled gluten-free)",
+      "Certain broth or stock (if containing gluten)",
+      "Pre-packaged seasoning mixes (if containing gluten)",
+      "Shared cooking utensils or surfaces"
+    ],
+    "safe": [
+      "Beef",
+      "Mushrooms",
+      "Onions",
+      "Sour cream",
+      "Gluten-free pasta or rice"
+    ]
+  },
+  "waiter_script": {
+    "preview": "Can you confirm that all ingredients used in the beef stroganoff are gluten-free?"
+  },
+  "safe_alternatives": [
+    "Grilled chicken with vegetables",
+    "Gluten-free stir-fry",
+    "Stuffed bell peppers",
+    "Zucchini noodles with meat sauce",
+    "Quinoa salad with beef"
+  ],
+  "faq": [
+    {
+      "question": "Can BiteRight confirm if Beef-stroganoff is gluten free?",
+      "answer": "BiteRight highlights likely gluten risks based on ingredients and preparation. Always confirm with the kitchen if you have coeliac disease."
+    },
+    {
+      "question": "What should I ask a restaurant?",
+      "answer": "Ask about shared equipment, sauces, marinades, and whether the kitchen has a dedicated gluten-free prep area."
+    }
+  ],
+  "cta": {
+    "title": "Want to scan menus in seconds?",
+    "body": "Download BiteRight to check ingredients and menu items on the go.",
+    "href": "https://apps.apple.com/app/biteright-gluten-scanner/id6755896176",
+    "label": "Download on the App Store"
+  }
+}
