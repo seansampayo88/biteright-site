@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "topic_key": "enchiladas",
+  "slug": "is-enchiladas-gluten-free",
+  "title": "Is Enchiladas Gluten Free? | BiteRight",
+  "description": "Public gluten safety analysis for Enchiladas. See major risks, safer alternatives, and what to ask before ordering.",
+  "heading": "Is Enchiladas gluten free?",
+  "intro": "This public analysis report explains the biggest gluten risks in Enchiladas and how to order more safely.",
+  "verdict": {
+    "status": "caution",
+    "summary": "Enchiladas can pose a gluten risk primarily due to the tortillas used and potential cross-contamination during preparation. It's important to verify the ingredients and cooking methods to ensure safety."
+  },
+  "disclaimer": "This guidance is informational only. Always verify ingredients and preparation with the restaurant.",
+  "meta": {
+    "updated_at": "2026-12-11"
+  },
+  "sections": [
+    {
+      "title": "Quick answer",
+      "body": "Enchiladas can vary by recipe, ingredients, and cross-contact controls in the kitchen."
+    },
+    {
+      "title": "Common gluten risks",
+      "body": "Watch for hidden sources like soy sauce, malt flavoring, marinades, thickeners, and shared fryers."
+    },
+    {
+      "title": "How BiteRight helps",
+      "body": "Scan menus and ingredient labels with BiteRight to get a localized gluten-risk breakdown in seconds."
+    }
+  ],
+  "ingredients": {
+    "risk": [
+      "Wheat flour tortillas",
+      "Shared cooking surfaces",
+      "Sauces containing gluten",
+      "Seasoned meats with gluten additives"
+    ],
+    "safe": [
+      "Corn tortillas",
+      "Homemade sauces without gluten",
+      "Dedicated gluten-free prep area",
+      "Fresh vegetables and meats without gluten additives"
+    ]
+  },
+  "waiter_script": {
+    "preview": "Are the tortillas made from corn and is there a dedicated gluten-free prep area?"
+  },
+  "safe_alternatives": [
+    "Tacos with corn tortillas",
+    "Stuffed peppers",
+    "Rice bowls with gluten-free ingredients",
+    "Salads with gluten-free dressings"
+  ],
+  "faq": [
+    {
+      "question": "Can BiteRight confirm if Enchiladas is gluten free?",
+      "answer": "BiteRight highlights likely gluten risks based on ingredients and preparation. Always confirm with the kitchen if you have coeliac disease."
+    },
+    {
+      "question": "What should I ask a restaurant?",
+      "answer": "Ask about shared equipment, sauces, marinades, and whether the kitchen has a dedicated gluten-free prep area."
+    }
+  ],
+  "cta": {
+    "title": "Want to scan menus in seconds?",
+    "body": "Download BiteRight to check ingredients and menu items on the go.",
+    "href": "https://apps.apple.com/app/biteright-gluten-scanner/id6755896176",
+    "label": "Download on the App Store"
+  }
+}
