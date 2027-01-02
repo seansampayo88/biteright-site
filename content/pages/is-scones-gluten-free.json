@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "topic_key": "scones",
+  "slug": "is-scones-gluten-free",
+  "title": "Is Scones Gluten Free? | BiteRight",
+  "description": "Public gluten safety analysis for Scones. See major risks, safer alternatives, and what to ask before ordering.",
+  "heading": "Is Scones gluten free?",
+  "intro": "This public analysis report explains the biggest gluten risks in Scones and how to order more safely.",
+  "verdict": {
+    "status": "caution",
+    "summary": "Traditional scones are typically made with wheat flour, which contains gluten, posing a risk for those with coeliac disease. However, gluten-free scones can be made with alternative flours, but cross-contamination is a concern."
+  },
+  "disclaimer": "This guidance is informational only. Always verify ingredients and preparation with the restaurant.",
+  "meta": {
+    "updated_at": "2027-01-02"
+  },
+  "sections": [
+    {
+      "title": "Quick answer",
+      "body": "Scones can vary by recipe, ingredients, and cross-contact controls in the kitchen."
+    },
+    {
+      "title": "Common gluten risks",
+      "body": "Watch for hidden sources like soy sauce, malt flavoring, marinades, thickeners, and shared fryers."
+    },
+    {
+      "title": "How BiteRight helps",
+      "body": "Scan menus and ingredient labels with BiteRight to get a localized gluten-risk breakdown in seconds."
+    }
+  ],
+  "ingredients": {
+    "risk": [
+      "Wheat flour",
+      "Barley flour",
+      "Oats (unless labeled gluten-free)",
+      "Baking powder (if contains gluten)",
+      "Shared preparation surfaces"
+    ],
+    "safe": [
+      "Almond flour",
+      "Coconut flour",
+      "Rice flour",
+      "Dedicated gluten-free baking powder",
+      "Dedicated gluten-free prep area"
+    ]
+  },
+  "waiter_script": {
+    "preview": "Are the scones made with gluten-free flour and prepared in a dedicated gluten-free area?"
+  },
+  "safe_alternatives": [
+    "Gluten-free muffins",
+    "Gluten-free biscuits",
+    "Gluten-free pancakes",
+    "Gluten-free bread",
+    "Gluten-free cookies"
+  ],
+  "faq": [
+    {
+      "question": "Can BiteRight confirm if Scones is gluten free?",
+      "answer": "BiteRight highlights likely gluten risks based on ingredients and preparation. Always confirm with the kitchen if you have coeliac disease."
+    },
+    {
+      "question": "What should I ask a restaurant?",
+      "answer": "Ask about shared equipment, sauces, marinades, and whether the kitchen has a dedicated gluten-free prep area."
+    }
+  ],
+  "cta": {
+    "title": "Want to scan menus in seconds?",
+    "body": "Download BiteRight to check ingredients and menu items on the go.",
+    "href": "https://apps.apple.com/app/biteright-gluten-scanner/id6755896176",
+    "label": "Download on the App Store"
+  }
+}

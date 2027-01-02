@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "topic_key": "tortilla-chips-alternatives",
+  "slug": "is-tortilla-chips-alternatives-gluten-free",
+  "title": "Is Tortilla-chips-alternatives Gluten Free? | BiteRight",
+  "description": "Public gluten safety analysis for Tortilla-chips-alternatives. See major risks, safer alternatives, and what to ask before ordering.",
+  "heading": "Is Tortilla-chips-alternatives gluten free?",
+  "intro": "This public analysis report explains the biggest gluten risks in Tortilla-chips-alternatives and how to order more safely.",
+  "verdict": {
+    "status": "caution",
+    "summary": "While many tortilla chip alternatives can be gluten-free, cross-contamination and the use of gluten-containing ingredients in some recipes pose a risk for those with coeliac disease. Care should be taken to ensure proper preparation methods are followed."
+  },
+  "disclaimer": "This guidance is informational only. Always verify ingredients and preparation with the restaurant.",
+  "meta": {
+    "updated_at": "2027-01-02"
+  },
+  "sections": [
+    {
+      "title": "Quick answer",
+      "body": "Tortilla-chips-alternatives can vary by recipe, ingredients, and cross-contact controls in the kitchen."
+    },
+    {
+      "title": "Common gluten risks",
+      "body": "Watch for hidden sources like soy sauce, malt flavoring, marinades, thickeners, and shared fryers."
+    },
+    {
+      "title": "How BiteRight helps",
+      "body": "Scan menus and ingredient labels with BiteRight to get a localized gluten-risk breakdown in seconds."
+    }
+  ],
+  "ingredients": {
+    "risk": [
+      "Wheat flour",
+      "Barley malt",
+      "Shared fryer",
+      "Seasoning blends with gluten",
+      "Corn tortillas made with gluten-containing additives"
+    ],
+    "safe": [
+      "Corn tortillas made without gluten additives",
+      "Dedicated GF prep area",
+      "Gluten-free seasoning blends",
+      "Baked tortilla chips made from corn",
+      "Rice-based chips"
+    ]
+  },
+  "waiter_script": {
+    "preview": "Can you confirm if the tortilla chips are made in a gluten-free environment?"
+  },
+  "safe_alternatives": [
+    "Vegetable chips",
+    "Popcorn",
+    "Rice cakes",
+    "Puffed corn snacks",
+    "Chickpea chips"
+  ],
+  "faq": [
+    {
+      "question": "Can BiteRight confirm if Tortilla-chips-alternatives is gluten free?",
+      "answer": "BiteRight highlights likely gluten risks based on ingredients and preparation. Always confirm with the kitchen if you have coeliac disease."
+    },
+    {
+      "question": "What should I ask a restaurant?",
+      "answer": "Ask about shared equipment, sauces, marinades, and whether the kitchen has a dedicated gluten-free prep area."
+    }
+  ],
+  "cta": {
+    "title": "Want to scan menus in seconds?",
+    "body": "Download BiteRight to check ingredients and menu items on the go.",
+    "href": "https://apps.apple.com/app/biteright-gluten-scanner/id6755896176",
+    "label": "Download on the App Store"
+  }
+}
